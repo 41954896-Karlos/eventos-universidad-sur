@@ -1,0 +1,37 @@
+{
+  "name": "eventos-universidad-sur",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "api": "json-server --watch db.json --port 3001",
+    "start": "concurrently \"npm run api\" \"npm run dev\"",
+    "build": "vite build",
+    "test": "jest --coverage"
+  },
+  "dependencies": {
+    "axios": "^1.22.0",
+    "bootstrap": "^5.3.9",
+    "bootstrap-icons": "^1.13.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7",
+    "sweetalert2": "^11.26.26"
+  },
+  "devDependencies": {
+    "@babel/preset-env": "^8.1.5",
+    "@babel/preset-react": "^8.1.5",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.14",
+    "@vitejs/plugin-react": "^6.3.1",
+    "babel-jest": "^30.5.2",
+    "concurrently": "^10.1.0",
+    "identity-obj-proxy": "^3.0.0",
+    "jest": "^30.5.2",
+    "jest-environment-jsdom": "^30.5.2",
+    "json-server": "^1.0.0-beta.15",
+    "vite": "^8.4.1"
+  }
+}

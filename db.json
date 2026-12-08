@@ -1,0 +1,63 @@
+{
+  "eventos": [
+    {
+      "id": "1",
+      "titulo": "Congreso Internacional de Inteligencia Artificial",
+      "tipo": "Conferencia",
+      "fecha": "2026-12-15",
+      "hora": "09:00",
+      "lugar": "Auditorio Principal - Campus Sur",
+      "ponente": "Dr. Fernando Ríos",
+      "capacidad": 120,
+      "descripcion": "Tendencias en modelos generativos, ética y aplicaciones en ingeniería."
+    },
+    {
+      "id": "2",
+      "titulo": "Taller Práctico de Arquitectura Cloud y Docker",
+      "tipo": "Taller",
+      "fecha": "2026-12-18",
+      "hora": "15:00",
+      "lugar": "Laboratorio de Cómputo B-204",
+      "ponente": "Ing. Christian Vega",
+      "capacidad": 40,
+      "descripcion": "Despliegue de microservicios y contenedores en entornos de producción."
+    },
+    {
+      "id": "3",
+      "titulo": "Seminario de Investigación Científica Universitaria",
+      "tipo": "Seminario",
+      "fecha": "2026-12-22",
+      "hora": "11:00",
+      "lugar": "Sala de Conferencias 2",
+      "ponente": "Dra. Elena Paredes",
+      "capacidad": 80,
+      "descripcion": "Metodología para publicación de artículos indexados."
+    }
+  ],
+  "participantes": [
+    {
+      "id": "101",
+      "codigo": "U2026001",
+      "nombres": "Carlos Quispe Pareja",
+      "email": "cquispe@unsur.edu.pe",
+      "rol": "Estudiante",
+      "carrera": "Ingeniería de Sistemas"
+    },
+    {
+      "id": "102",
+      "codigo": "D2026014",
+      "nombres": "María Fernanda Torres",
+      "email": "mtorres@unsur.edu.pe",
+      "rol": "Docente",
+      "carrera": "Ingeniería de Sistemas"
+    }
+  ],
+  "inscripciones": [
+    {
+      "id": "501",
+      "eventoId": "1",
+      "participanteId": "101",
+      "fechaInscripcion": "2026-12-07"
+    }
+  ]
+}
